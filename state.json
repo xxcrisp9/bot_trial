@@ -1,0 +1,31 @@
+{
+  "balance": 1000.0,
+  "peak": 1000.0,
+  "positions": {},
+  "losses": 0,
+  "pause": 0,
+  "last": {
+    "BTC": 1798630080,
+    "ETH": 1798630080
+  },
+  "events": [
+    {
+      "utc": 1798630080,
+      "coin": "BTC",
+      "action": "WAIT",
+      "why": "Trend discordanti"
+    },
+    {
+      "utc": 1798630080,
+      "coin": "ETH",
+      "action": "WAIT",
+      "why": "Trend discordanti"
+    }
+  ],
+  "cooldown": {},
+  "day": "2026-12-30",
+  "dayBase": 1000.0,
+  "week": "2026-53",
+  "weekBase": 1000.0,
+  "last_tick": 1798630105
+}
