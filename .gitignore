@@ -1,0 +1,4 @@
+paper.json
+paper.tmp
+.env
+__pycache__/
