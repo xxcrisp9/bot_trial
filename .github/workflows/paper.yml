@@ -1,0 +1,44 @@
+name: BTC and ETH paper simulation
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/paper.yml', 'agent.py', 'paper_tick.py']
+permissions:
+  contents: write
+concurrency:
+  group: paper-account
+  cancel-in-progress: false
+jobs:
+  simulate:
+    if: github.ref == 'refs/heads/main' && github.repository == 'xxcrisp9/bot_trial' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest
+      - name: Restore virtual account
+        run: |
+          set -eu
+          if git ls-remote --exit-code --heads origin refs/heads/paper-state; then
+            git fetch --depth=1 origin refs/heads/paper-state
+            git worktree add --detach account FETCH_HEAD
+            test -s account/state.json
+          else
+            test "$?" = 2
+            git worktree add --orphan -b paper-state account
+          fi
+      - name: Simulate using public candles
+        run: python3 paper_tick.py
+      - name: Save simulated results
+        working-directory: account
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json README.md
+          git commit -m "Record simulated account"
+          git push origin HEAD:refs/heads/paper-state
