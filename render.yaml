@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bot-trial-paper
+    runtime: python
+    plan: free
+    buildCommand: python -m unittest
+    startCommand: python -u agent.py --web
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
