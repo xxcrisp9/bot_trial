@@ -2,7 +2,7 @@
 
 Virtual funds only. Starting balance $1,000. No live orders.
 
-Last attempt 2026-12-31 08:34 UTC · 3318s since previous run
+Last attempt 2026-12-31 09:28 UTC · 3196s since previous run
 
 Realized balance **$1000.00** · Peak $1000.00
 
@@ -12,6 +12,8 @@ Schedule delayed. Missed entry decisions were not replayed.
 
 | UTC | Asset | Action | Reason | Net realized USD |
 |---|---|---|---|---|
+| 12-31 09:28 | ETH | WAIT | Trend discordanti |  |
+| 12-31 09:28 | BTC | WAIT | Trend discordanti |  |
 | 12-31 08:34 | ETH | WAIT | Trend discordanti |  |
 | 12-31 08:34 | BTC | WAIT | Trend discordanti |  |
 | 12-31 07:39 | ETH | WAIT | Trend discordanti |  |
@@ -30,5 +32,3 @@ Schedule delayed. Missed entry decisions were not replayed.
 | 12-31 01:36 | BTC | WAIT | Conferma 5m insufficiente |  |
 | 12-31 00:28 | ETH | WAIT | Movimento troppo esteso o ATR nullo |  |
 | 12-31 00:28 | BTC | WAIT | Movimento troppo esteso o ATR nullo |  |
-| 12-30 23:51 | ETH | WAIT | Trend discordanti |  |
-| 12-30 23:51 | BTC | WAIT | Conferma 5m insufficiente |  |
