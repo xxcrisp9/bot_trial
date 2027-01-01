@@ -1,23 +1,12 @@
 {
-  "balance": 1000.0,
+  "balance": 984.4424420502771,
   "peak": 1000.0,
-  "positions": {
-    "BTC": {
-      "entry": 49008.0,
-      "margin": 400.0,
-      "side": -1,
-      "stop": 49217.600000000006,
-      "target": 48382.9664,
-      "start": 1798829880,
-      "checked": 1798829880,
-      "risk": 22.707411034933408
-    }
-  },
-  "losses": 0,
+  "positions": {},
+  "losses": 1,
   "pause": 0,
   "last": {
-    "BTC": 1798829880,
-    "ETH": 1798829880
+    "BTC": 1798832580,
+    "ETH": 1798832580
   },
   "events": [
     {
@@ -857,12 +846,28 @@
       "coin": "ETH",
       "action": "WAIT",
       "why": "Trend discordanti"
+    },
+    {
+      "utc": 1798832580,
+      "coin": "BTC",
+      "action": "CLOSE",
+      "price": 49130.0,
+      "pnl": -15.56,
+      "why": "Persa la media 15m con momentum contrario"
+    },
+    {
+      "utc": 1798832580,
+      "coin": "ETH",
+      "action": "WAIT",
+      "why": "Trend discordanti"
     }
   ],
-  "cooldown": {},
+  "cooldown": {
+    "BTC": 1798833480
+  },
   "day": "2027-01-01",
   "dayBase": 1000.0,
   "week": "2026-53",
   "weekBase": 1000.0,
-  "last_tick": 1798829917
+  "last_tick": 1798832602
 }
