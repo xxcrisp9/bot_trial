@@ -1,12 +1,23 @@
 {
   "balance": 1000.0,
   "peak": 1000.0,
-  "positions": {},
+  "positions": {
+    "BTC": {
+      "entry": 49008.0,
+      "margin": 400.0,
+      "side": -1,
+      "stop": 49217.600000000006,
+      "target": 48382.9664,
+      "start": 1798829880,
+      "checked": 1798829880,
+      "risk": 22.707411034933408
+    }
+  },
   "losses": 0,
   "pause": 0,
   "last": {
-    "BTC": 1798827060,
-    "ETH": 1798827060
+    "BTC": 1798829880,
+    "ETH": 1798829880
   },
   "events": [
     {
@@ -824,6 +835,28 @@
       "coin": "ETH",
       "action": "WAIT",
       "why": "Trend discordanti"
+    },
+    {
+      "utc": 1798829880,
+      "coin": "BTC",
+      "action": "SHORT",
+      "why": "Trend concordi e volume 5m sopra media",
+      "position": {
+        "entry": 49008.0,
+        "margin": 400.0,
+        "side": -1,
+        "stop": 49217.600000000006,
+        "target": 48382.9664,
+        "start": 1798829880,
+        "checked": 1798829880,
+        "risk": 22.707411034933408
+      }
+    },
+    {
+      "utc": 1798829880,
+      "coin": "ETH",
+      "action": "WAIT",
+      "why": "Trend discordanti"
     }
   ],
   "cooldown": {},
@@ -831,5 +864,5 @@
   "dayBase": 1000.0,
   "week": "2026-53",
   "weekBase": 1000.0,
-  "last_tick": 1798827071
+  "last_tick": 1798829917
 }
