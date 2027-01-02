@@ -5,8 +5,8 @@
   "losses": 1,
   "pause": 0,
   "last": {
-    "BTC": 1798886280,
-    "ETH": 1798886280
+    "BTC": 1798888380,
+    "ETH": 1798888380
   },
   "events": [
     {
@@ -1112,6 +1112,18 @@
       "coin": "ETH",
       "action": "WAIT",
       "why": "Trend discordanti"
+    },
+    {
+      "utc": 1798888380,
+      "coin": "BTC",
+      "action": "WAIT",
+      "why": "Trend discordanti"
+    },
+    {
+      "utc": 1798888380,
+      "coin": "ETH",
+      "action": "WAIT",
+      "why": "Trend discordanti"
     }
   ],
   "cooldown": {
@@ -1121,5 +1133,5 @@
   "dayBase": 984.4424420502771,
   "week": "2026-53",
   "weekBase": 1000.0,
-  "last_tick": 1798886321
+  "last_tick": 1798888387
 }
